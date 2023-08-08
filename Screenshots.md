@@ -1,0 +1,8 @@
+![main](https://github.com/pelemarse/apollo-theme/assets/29234307/41d6beb9-793e-4b5c-808b-2db1802d7816)
+![info-menu](https://github.com/pelemarse/apollo-theme/assets/29234307/99865fd0-0171-47d8-a12a-04ff0eb01be1)
+![file-picker](https://github.com/pelemarse/apollo-theme/assets/29234307/7a031d57-d71d-4091-84bb-beb41c92c3ae)
+![cmd-menu](https://github.com/pelemarse/apollo-theme/assets/29234307/e1dbe1bf-0599-47db-961f-9367e742ac9f)
+![split](https://github.com/pelemarse/apollo-theme/assets/29234307/7880adcb-8b27-4fa1-805b-9c2ed716d85e)
+![documentation](https://github.com/pelemarse/apollo-theme/assets/29234307/6dc29514-84df-42e0-a7e9-9084494305c9)
+![selected-text](https://github.com/pelemarse/apollo-theme/assets/29234307/f4dae808-b008-40c8-9ab8-af0da4343311)
+![whitespace-rulers-guides](https://github.com/pelemarse/apollo-theme/assets/29234307/d7156ed1-cbfa-4ae7-ab55-9ba3a5dd0420)
